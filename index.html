@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Meta -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Feminic Couture — Lagos' No.1 Fashion Store</title>
+  <meta name="description" content="La Feminic Couture — Redefining style, confidence & elegance for the Lagos woman. Lagos' No.1 fashion store. Visit us at No 94 Obafemi Awolowo Way, Ikeja." />
+
+  <!-- Fonts: Serif for headings, Sans for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Import Map -->
+  <script type="importmap">
+  {
+    "imports": {
+      "gsap": "https://esm.sh/gsap@3.12.5",
+      "gsap/ScrollTrigger": "https://esm.sh/gsap@3.12.5/ScrollTrigger",
+      "swiper": "https://esm.sh/swiper@11",
+      "swiper/modules": "https://esm.sh/swiper@11/modules"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo">La Feminic Couture</div>
+      <nav class="nav-menu">
+        <a href="#home" class="active">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#new">New Arrivals</a>
+        <a href="#collections">Collections</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Slider -->
+  <section id="home" class="hero">
+    <div class="swiper hero-swiper">
+      <div class="swiper-wrapper">
+        <!-- Slide 1 (video) -->
+        <div class="swiper-slide hero-slide">
+          <video class="hero-media" autoplay muted loop playsinline poster="https://images.pexels.com/photos/6311581/pexels-photo-6311581.jpeg?auto=compress&cs=tinysrgb&w=1600">
+            <source src="https://videos.pexels.com/video-files/5844520/5844520-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <!-- Slide 2 (image) -->
+        <div class="swiper-slide hero-slide">
+          <img class="hero-media" src="https://images.pexels.com/photos/6311532/pexels-photo-6311532.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="La Feminic Couture — Editorial look" />
+        </div>
+        <!-- Slide 3 (video) -->
+        <div class="swiper-slide hero-slide">
+          <video class="hero-media" autoplay muted loop playsinline poster="https://images.pexels.com/photos/6311514/pexels-photo-6311514.jpeg?auto=compress&cs=tinysrgb&w=1600">
+            <source src="https://videos.pexels.com/video-files/5727000/5727000-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="hero-overlay">
+      <h1 class="hero-title">
+        <span class="line-1">La Feminic Couture</span>
+        <em class="line-2">Lagos' No.1 Fashion Store</em>
+      </h1>
+      <div class="hero-ctas">
+        <a href="#shop" class="btn btn-primary">✨ Shop Now</a>
+        <a href="#contact" class="btn btn-outline">📍 Visit Our Store</a>
+      </div>
+    </div>
+    <canvas class="spark-canvas" aria-hidden="true"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+  </section>
+
+  <!-- About / Brand -->
+  <section class="about section split">
+    <div class="container split-inner">
+      <div class="split-left">
+        <h2 class="section-title">Redefining Style, Confidence & Elegance for the Lagos Woman.</h2>
+        <p class="section-subtext">Located at <strong>No 94 Obafemi Awolowo Way, Ikeja</strong> — We bring top‑notch fashion directly to you.</p>
+      </div>
+      <div class="split-right">
+        <video class="about-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/4666758/pexels-photo-4666758.jpeg?auto=compress&cs=tinysrgb&w=1200">
+          <source src="https://videos.pexels.com/video-files/3733495/3733495-uhd_2560_1440_30fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collections -->
+  <section id="new" class="featured section">
+    <div class="container">
+      <div class="section-head">
+        <h3 class="eyebrow">New Arrivals – Just In Store</h3>
+        <a href="#shop" class="link">Explore All</a>
+      </div>
+
+      <div class="grid products">
+        <a class="card" href="#shop">
+          <div class="media">
+            <img src="https://images.pexels.com/photos/6311583/pexels-photo-6311583.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Elegant gown" />
+            <div class="overlay-actions">
+              <button class="mini-btn">Add to Cart</button>
+              <button class="mini-btn outline">Quick View</button>
+            </div>
+          </div>
+          <div class="label">Satin Evening Gown</div>
+        </a>
+        <a class="card" href="#shop">
+          <div class="media">
+            <img src="https://images.pexels.com/photos/5325581/pexels-photo-5325581.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Tailored jumpsuit" />
+          </div>
+          <div class="label">Tailored Jumpsuit</div>
+        </a>
+        <a class="card" href="#shop">
+          <div class="media">
+            <img src="https://images.pexels.com/photos/6311550/pexels-photo-6311550.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Statement dress" />
+          </div>
+          <div class="label">Statement Dress</div>
+        </a>
+        <a class="card" href="#shop">
+          <div class="media">
+            <img src="https://images.pexels.com/photos/6311264/pexels-photo-6311264.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Chic heels" />
+          </div>
+          <div class="label">Chic Heels</div>
+        </a>
+        <a class="card" href="#shop">
+          <div class="media">
+            <img src="https://images.pexels.com/photos/6311256/pexels-photo-6311256.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Modern two-piece" />
+          </div>
+          <div class="label">Modern Two‑Piece</div>
+        </a>
+        <a class="card" href="#shop">
+          <div class="media">
+            <img src="https://images.pexels.com/photos/5705496/pexels-photo-5705496.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Runway-ready look" />
+          </div>
+          <div class="label">Runway‑Ready Look</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Assurance Banner -->
+  <section class="assurance section">
+    <div class="container">
+      <ul class="assurance-row">
+        <li>🚚 <span>Fast Delivery</span></li>
+        <li>🔄 <span>Exchange Only (No Refund)</span></li>
+        <li>📍 <span>Lagos Store</span></li>
+        <li>💬 <span>24/7 WhatsApp Support</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Instagram Feed -->
+  <section class="marquee section" aria-label="Fashion Motion Banner">
+    <div class="marquee-track" data-dup>
+      ✨ NEW ARRIVALS ✨ LUXURY PIECES ✨ LIMITED EDITION ✨ LAGOS STYLE ✨
+    </div>
+    <div class="marquee-track clone">
+      ✨ NEW ARRIVALS ✨ LUXURY PIECES ✨ LIMITED EDITION ✨ LAGOS STYLE ✨
+    </div>
+  </section>
+
+  <section id="collections" class="instagram section">
+    <div class="container">
+      <div class="section-head">
+        <h3 class="eyebrow">@lafeminiccouture</h3>
+        <a class="link glow-btn" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener">Follow us</a>
+      </div>
+      <div class="swiper ig-swiper">
+        <div class="swiper-wrapper" id="ig-swiper-wrapper">
+          <div class="swiper-slide"><a class="ig-card" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener"><img src="https://images.pexels.com/photos/7940620/pexels-photo-7940620.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IG look 1" /></a></div>
+          <div class="swiper-slide"><a class="ig-card" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener"><img src="https://images.pexels.com/photos/6311553/pexels-photo-6311553.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IG look 2" /></a></div>
+          <div class="swiper-slide"><a class="ig-card" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener"><img src="https://images.pexels.com/photos/6311616/pexels-photo-6311616.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IG look 3" /></a></div>
+          <div class="swiper-slide"><a class="ig-card" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener"><img src="https://images.pexels.com/photos/6311655/pexels-photo-6311655.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IG look 4" /></a></div>
+          <div class="swiper-slide"><a class="ig-card" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener"><img src="https://images.pexels.com/photos/5705497/pexels-photo-5705497.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IG look 5" /></a></div>
+          <div class="swiper-slide"><a class="ig-card" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener"><img src="https://images.pexels.com/photos/6311582/pexels-photo-6311582.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IG look 6" /></a></div>
+        </div>
+        <div class="swiper-pagination ig-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="glitter-layer" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="foot-brand">
+        <div class="logo">La Feminic Couture</div>
+        <p>No 94 Obafemi Awolowo Way, Ikeja, Lagos</p>
+        <p><a class="link" href="https://wa.me/2349012345678" target="_blank" rel="noopener">WhatsApp: +234 901 234 5678</a></p>
+      </div>
+      <div class="foot-links">
+        <h4>Shop</h4>
+        <a href="#shop">All Products</a>
+        <a href="#new">New Arrivals</a>
+        <a href="#collections">Collections</a>
+      </div>
+      <div class="foot-links">
+        <h4>Support</h4>
+        <a href="#returns">Returns (Exchange Only)</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:hello@lafeminiccouture.com">Email Us</a>
+      </div>
+      <div class="foot-links">
+        <h4>Follow</h4>
+        <a class="social" href="https://instagram.com/lafeminiccouture" target="_blank" rel="noopener">Instagram</a>
+        <a class="social" href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a class="social" href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2025 La Feminic Couture – Lagos' No.1 Fashion Store. <a class="whats-pulse" href="https://wa.me/2349012345678" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="whatsapp-fab" href="https://wa.me/2349012345678" target="_blank" aria-label="Chat on WhatsApp" rel="noopener">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M20.52 3.48A11.94 11.94 0 0 0 12.06 0 12 12 0 0 0 0 12a11.88 11.88 0 0 0 1.62 6.06L0 24l6.18-1.62A12.18 12.18 0 0 0 12 24a12 12 0 0 0 12-12c0-3.18-1.32-6.18-3.48-8.52zM12 21.6c-1.8 0-3.54-.48-5.1-1.38l-.36-.24-3.66.96.96-3.54-.24-.36A9.52 9.52 0 1 1 12 21.6zm5.46-7.2c-.3-.18-1.74-.84-2.04-.96-.3-.12-.54-.18-.78.18-.24.36-.9 1.02-1.08 1.26-.18.24-.42.27-.72.09-.3-.18-1.26-.48-2.4-1.5-.9-.78-1.5-1.74-1.68-2.04-.18-.3 0-.48.12-.66.12-.12.3-.36.42-.54.12-.18.18-.3.24-.48.12-.18.06-.36 0-.54-.06-.18-.78-1.86-1.08-2.52-.3-.72-.6-.6-.78-.6h-.66c-.18 0-.48.06-.72.36s-.96.96-.96 2.34 1 2.7 1.14 2.88c.12.18 1.98 3.06 4.92 4.2.69.3 1.23.48 1.65.6.69.21 1.32.18 1.8.12.54-.06 1.74-.72 1.98-1.41.24-.69.24-1.29.18-1.41-.06-.12-.24-.18-.54-.36z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <!-- Scripts -->
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./config.js"></script>
+</body>
+</html>
